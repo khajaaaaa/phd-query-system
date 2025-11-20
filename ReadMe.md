@@ -59,11 +59,11 @@ Implemented `QuerySystem` class with the following capabilities:
 
 ## System Capabilities
 
-✅ **Multi-hop queries** - Traces through 4 tables: Products → Assemblies → Parts → Suppliers  
-✅ **Text search** - Finds product reviews by name with normalization  
-✅ **Traceability** - Every query shows execution steps  
-✅ **Hybrid queries** - Combines structured and unstructured data  
-✅ **Fast execution** - All queries run in <1 second  
+ **Multi-hop queries** - Traces through 4 tables: Products → Assemblies → Parts → Suppliers  
+ **Text search** - Finds product reviews by name with normalization  
+ **Traceability** - Every query shows execution steps  
+ **Hybrid queries** - Combines structured and unstructured data  
+ **Fast execution** - All queries run in <1 second  
 
 ## Architecture Highlights
 
